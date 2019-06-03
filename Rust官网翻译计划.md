@@ -17,7 +17,7 @@
 
 ### 协作方式：
 
-Fork本项目：`[rust-lang-cn/www.rust-lang.org](https://github.com/rust-lang-cn/www.rust-lang.org)`
+Fork本项目：[rust-lang-cn/www.rust-lang.org](https://github.com/rust-lang-cn/www.rust-lang.org)
 
 然后给本项目提交PR，翻译完之后，再统一通过该项目给官方提PR.
 
